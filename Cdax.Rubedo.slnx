@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Cdax.Rubedo/Cdax.Rubedo.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Cdax.Rubedo.Tests/Cdax.Rubedo.Tests.csproj" />
+  </Folder>
+</Solution>
