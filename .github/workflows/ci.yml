@@ -48,7 +48,7 @@ jobs:
 
       - name: Test
         if: matrix.advisory == false || steps.setup.outcome == 'success'
-        run: dotnet test tests/Cdax.Rubedo.Tests -c Release -p:TargetFrameworks=${{ matrix.tfm }} ${{ matrix.extra }}
+        run: dotnet test tests/Cdax.Rubedo.Tests/Cdax.Rubedo.Tests.csproj -c Release -p:TargetFrameworks=${{ matrix.tfm }} ${{ matrix.extra }}
 
       - name: Format check (.NET 11 row only)
         if: matrix.tfm == 'net11.0'
