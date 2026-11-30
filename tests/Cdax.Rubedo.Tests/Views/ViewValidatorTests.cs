@@ -13,7 +13,7 @@ public class ViewValidatorTests
         Dictionary<string, ViewDataSource>? data = null,
         Dictionary<string, ViewAction>? actions = null,
         int dslVersion = ViewValidator.SupportedDslVersion,
-        string name = "bazaar.gc.feed") =>
+        string name = "example.feed") =>
         new(dslVersion, name,
             (IReadOnlyDictionary<string, ViewDataSource>)(data ?? new Dictionary<string, ViewDataSource>()),
             root,

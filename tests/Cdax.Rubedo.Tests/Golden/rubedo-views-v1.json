@@ -7,7 +7,7 @@
       "name": "minimal_valid_text",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "stack",
           "children": [
@@ -162,7 +162,7 @@
       "name": "unsupported_dsl_version",
       "document": {
         "dslVersion": 2,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "stack"
         }
@@ -222,7 +222,7 @@
       "name": "unknown_widget_stops_the_walk",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "carousel",
           "children": [
@@ -242,7 +242,7 @@
       "name": "button_without_label",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "button"
         }
@@ -257,7 +257,7 @@
       "name": "icon_with_empty_label",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "icon",
           "props": {
@@ -276,7 +276,7 @@
       "name": "icon_without_name",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "icon",
           "props": {
@@ -294,7 +294,7 @@
       "name": "input_without_label",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "input"
         }
@@ -309,7 +309,7 @@
       "name": "button_points_at_undeclared_action",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "button",
           "props": {
@@ -328,7 +328,7 @@
       "name": "button_action_must_be_a_string",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "button",
           "props": {
@@ -347,7 +347,7 @@
       "name": "leaf_with_children",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "text",
           "props": {
@@ -444,7 +444,7 @@
       "name": "data_name_with_hyphen",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "data": {
           "unread-count": {
             "capability": "gc.feed",
@@ -465,7 +465,7 @@
       "name": "data_name_shadows_context",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "data": {
           "widthDp": {
             "capability": "gc.feed",
@@ -486,7 +486,7 @@
       "name": "visible_when_must_be_bool",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "data": {
           "unread": {
             "capability": "gc.feed",
@@ -513,7 +513,7 @@
       "name": "enabled_when_must_be_bool",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "data": {
           "title": {
             "capability": "gc.feed",
@@ -540,7 +540,7 @@
       "name": "expression_uses_undeclared_name",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "text",
           "props": {
@@ -561,7 +561,7 @@
       "name": "expression_that_does_not_parse",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "text",
           "props": {
@@ -607,7 +607,7 @@
       "name": "document_missing_root_is_a_read_error",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed"
+        "name": "example.feed"
       },
       "expect": {
         "readError": true
@@ -617,7 +617,7 @@
       "name": "prop_that_is_an_object_without_expr",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "root": {
           "widget": "text",
           "props": {
@@ -635,7 +635,7 @@
       "name": "unknown_data_type_is_a_read_error",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "data": {
           "x": {
             "capability": "gc.feed",
@@ -654,7 +654,7 @@
       "name": "unknown_action_kind_is_a_read_error",
       "document": {
         "dslVersion": 1,
-        "name": "bazaar.gc.feed",
+        "name": "example.feed",
         "actions": {
           "go": {
             "kind": "fetch"
