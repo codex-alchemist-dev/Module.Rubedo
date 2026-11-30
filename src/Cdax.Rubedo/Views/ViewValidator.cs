@@ -44,7 +44,7 @@ public static class ViewValidator
 
         if (!IsDottedName(document.Name))
         {
-            problems.Add(new RubedoDiagnostic("view.bad_name", $"View name '{document.Name}' must be dotted lower-case segments, such as 'bazaar.gc.feed'."));
+            problems.Add(new RubedoDiagnostic("view.bad_name", $"View name '{document.Name}' must be dotted lower-case segments, such as 'example.feed'."));
         }
 
         var scope = BuildScope(document, problems);
